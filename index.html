@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>انعكاس الذات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div id="start-screen" class="screen">
+    <h1>انعكاس الذات</h1>
+    <p class="intro">
+      هذه ليست مجرد لعبة… بل اختبار لما لا تقوله أنت عن نفسك.
+    </p>
+
+    <input id="playerName" placeholder="اكتب اسمك..." />
+    <button onclick="startGame()">ابدأ الرحلة</button>
+  </div>
+
+  <div id="game-screen" class="screen hidden">
+    <h2 id="question"></h2>
+    <div id="answers"></div>
+  </div>
+
+  <div id="result-screen" class="screen hidden">
+    <h2 id="final-title"></h2>
+    <p id="final-text"></p>
+
+    <h3 id="story-name"></h3>
+    <p id="story-desc"></p>
+
+    <p id="quote"></p>
+
+    <button onclick="restart()">إعادة اللعب</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
